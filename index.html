@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santhosh — Creative Developer</title>
+  <meta name="description" content="Portfolio of a software engineer & creative technologist — WebGL, 3D graphics, and interactive experiences." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav>
+    <a class="nav-name" href="#top">—</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#lab">Lab</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header id="top">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <span class="tick tl" aria-hidden="true"></span>
+    <span class="tick tr" aria-hidden="true"></span>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span id="type"></span><span class="cursor"></span></p>
+      <h1>
+        <span class="row"><span>Creative</span></span>
+        <span class="row"><span>Developer</span></span>
+      </h1>
+      <div class="hero-meta">
+        <p class="hero-sub"></p>
+        <div class="hero-hud">
+          <div>FIELD <b>STORMY WINDOW — LIVE</b></div>
+          <div>INPUT <b>AMBIENT — NO INPUT</b></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
+
+  <section id="work">
+    <div class="sec-head reveal">
+      <span class="sec-index">01</span>
+      <h2 class="sec-title">Selected Work</h2>
+      <span class="sec-rule"></span>
+      <span class="sec-tag">2022 → 2026</span>
+    </div>
+    <div id="work-list"></div>
+  </section>
+
+  <section id="about">
+    <div class="sec-head reveal">
+      <span class="sec-index">02</span>
+      <h2 class="sec-title">About</h2>
+      <span class="sec-rule"></span>
+      <span class="sec-tag">ENGINEER × ARTIST</span>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="about-lede"></p>
+        <p class="about-body"></p>
+      </div>
+      <div class="cap-list reveal" id="cap-list"></div>
+    </div>
+  </section>
+
+  <section id="lab">
+    <div class="sec-head reveal">
+      <span class="sec-index">03</span>
+      <h2 class="sec-title">The Lab</h2>
+      <span class="sec-rule"></span>
+      <span class="sec-tag">EXPERIMENTS &amp; SKETCHES</span>
+    </div>
+    <div class="lab-grid reveal" id="lab-grid"></div>
+  </section>
+
+  <footer id="contact">
+    <p class="foot-eyebrow">Available for freelance &amp; full-time</p>
+    <h2 class="foot-title">
+      LET'S BUILD<br /><a id="foot-mail" href="#">SOMETHING →</a>
+    </h2>
+    <div class="foot-links" id="foot-links"></div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+footer {
+  background: var(--phos); color: var(--void);
+  padding: clamp(64px, 11vh, 130px) var(--gutter) 32px;
+}
+.foot-eyebrow { font-family: var(--mono); font-size: 12.5px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 18px; opacity: .75; }
+.foot-title {
+  font-family: var(--display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(30px, 6.4vw, 88px); line-height: 1.02; letter-spacing: -.01em;
+}
+.foot-title a { display: inline-block; border-bottom: 4px solid var(--void); transition: opacity .25s; }
+.foot-title a:hover { opacity: .6; }
+.foot-links {
+  display: flex; gap: clamp(16px, 4vw, 44px); flex-wrap: wrap;
+  margin-top: clamp(36px, 7vh, 72px); padding-top: 22px;
+  border-top: 1px solid rgba(16, 14, 9, .35);
+  font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em;
+}
+.foot-links a { transition: opacity .2s; }
+.foot-links a:hover { opacity: .55; }
+.foot-note { margin-left: auto; opacity: .7; }

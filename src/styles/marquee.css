@@ -1,0 +1,17 @@
+.marquee {
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  overflow: hidden; white-space: nowrap;
+  background: var(--panel); padding: 13px 0;
+}
+.marquee-track {
+  display: inline-block;
+  font-family: var(--mono); font-size: 13px; letter-spacing: .14em;
+  color: var(--phos-dim); text-transform: uppercase;
+  animation: scroll 26s linear infinite;
+}
+.marquee-track b { color: var(--phos); font-weight: 500; }
+@keyframes scroll { to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none !important; }
+}

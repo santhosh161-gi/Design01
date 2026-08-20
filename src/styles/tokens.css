@@ -1,0 +1,20 @@
+/* Design tokens — the single source of truth for the visual system. */
+:root {
+  /* palette: amber phosphor on a switched-off CRT */
+  --void:     #100E09;
+  --panel:    #181510;
+  --phos:     #FFB000;
+  --phos-dim: #8f7743;
+  --fog:      #CFC6B4;
+  --bright:   #F4EDDD;
+  --line:     #2b261c;
+
+  /* type */
+  --mono:    'IBM Plex Mono', monospace;
+  --body:    'Space Grotesk', system-ui, sans-serif;
+  --display: 'Unbounded', sans-serif;
+
+  /* rhythm */
+  --gutter: clamp(18px, 4vw, 52px);
+  --section-pad: clamp(68px, 10vh, 130px);
+}
